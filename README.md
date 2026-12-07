@@ -6,9 +6,9 @@ Answer the three questions every new business has: how many sales to break even,
 
 ## Get it
 
-- Free / pay what you want: [Startup Profit & Break-even Planner](https://tuhaku.gumroad.com/l/startup-planner-free)
-- Full version: [Small Business Financial Model](https://tuhaku.gumroad.com/l/financial-model)
-- All four templates: [Finance Toolkit](https://tuhaku.gumroad.com/l/finance-toolkit) ($49)
+- Free / pay what you want: [Startup Profit & Break-even Planner](https://gumroad.com/l/startup-planner-free)
+- Full version: [Small Business Financial Model](https://gumroad.com/l/financial-model)
+- All four templates: [Finance Toolkit](https://gumroad.com/l/finance-toolkit) ($49)
 
 ## Download
 
@@ -40,19 +40,19 @@ Type your price, first-month sales, monthly growth, variable cost % and fixed co
 
 ![Full version preview (sample data, fictional)](images/full-version.png)
 
-Get it on Gumroad: **https://tuhaku.gumroad.com** (instant download).
+Get it on Gumroad: **https://gumroad.com/l/finance-toolkit** (instant download).
 
 ## FAQ
 
 **What does the full model add?**  
-36 months, a full income statement, cash flow and balance sheet, loan schedule, payment terms, depreciation, annual summary, charts and checks. $29 at the Gumroad store (https://tuhaku.gumroad.com).
+36 months, a full income statement, cash flow and balance sheet, loan schedule, payment terms, depreciation, annual summary, charts and checks. $29 at the Gumroad store (https://gumroad.com/l/finance-toolkit).
 
 **Advice?**  
 For planning only, not tax, legal or investment advice.
 
 ## License
 
-Free under [CC BY 4.0](LICENSE). Credit with a link to https://tuhaku.gumroad.com.
+Free under [CC BY 4.0](LICENSE). Credit with a link to https://gumroad.com/l/finance-toolkit.
 
 ---
 
