@@ -4,6 +4,12 @@ Answer the three questions every new business has: how many sales to break even,
 
 ![Preview of the free template (sample data, fictional)](images/preview.png)
 
+## Get it
+
+- Free / pay what you want: [Startup Profit & Break-even Planner](https://tuhaku.gumroad.com/l/startup-planner-free)
+- Full version: [Small Business Financial Model](https://tuhaku.gumroad.com/l/financial-model)
+- All four templates: [Finance Toolkit](https://tuhaku.gumroad.com/l/finance-toolkit) ($49)
+
 ## Download
 
 - **[Download Startup-Profit-Breakeven-Planner-LITE.xlsx](Startup-Profit-Breakeven-Planner-LITE.xlsx)** (click the file, then the download button), or clone this repo.
